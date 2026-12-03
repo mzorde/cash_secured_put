@@ -1,0 +1,25 @@
+Daily Stock Screener - run 2026-12-03
+Candidates scanned: 503
+Qualifying tickers: 20
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 6.36%  strike=91.25  prem=5.80  delta=-0.300  exp=2026-12-31  appr=2147%  pe=6.4
+   2. COHR   yield= 5.22%  strike=245.0  prem=12.80  delta=-0.297  exp=2026-12-31  appr=141%  pe=55.9
+   3. MRVL   yield= 4.83%  strike=150.0  prem=7.25  delta=-0.314  exp=2026-12-31  appr=37%  pe=53.1
+   4. MU     yield= 4.69%  strike=700.0  prem=32.85  delta=-0.300  exp=2026-12-31  appr=641%  pe=10.2
+   5. DELL   yield= 4.66%  strike=350.0  prem=16.30  delta=-0.312  exp=2026-12-31  appr=207%  pe=21.9
+   6. CIEN   yield= 4.64%  strike=265.0  prem=12.30  delta=-0.297  exp=2026-12-31  appr=301%  pe=58.1
+   7. KLAC   yield= 4.21%  strike=145.0  prem=6.10  delta=-0.334  exp=2026-12-31  appr=135%  pe=33.6
+   8. TER    yield= 4.04%  strike=235.0  prem=9.50  delta=-0.309  exp=2026-12-31  appr=119%  pe=29.3
+   9. LRCX   yield= 4.03%  strike=195.0  prem=7.85  delta=-0.300  exp=2026-12-31  appr=174%  pe=31.4
+  10. HPE    yield= 3.76%  strike=45.0  prem=1.69  delta=-0.313  exp=2026-12-31  appr=131%  pe=15.6
+  11. WDC    yield= 3.67%  strike=305.0  prem=11.20  delta=-0.306  exp=2026-12-31  appr=506%  pe=11.6
+  12. GLW    yield= 3.45%  strike=110.0  prem=3.80  delta=-0.281  exp=2026-12-31  appr=150%  pe=48.4
+  13. AMAT   yield= 3.38%  strike=320.0  prem=10.80  delta=-0.295  exp=2026-12-31  appr=93%  pe=27.3
+  14. AVGO   yield= 3.38%  strike=320.0  prem=10.80  delta=-0.288  exp=2026-12-31  appr=105%  pe=41.7
+  15. ANET   yield= 3.21%  strike=190.0  prem=6.10  delta=-0.312  exp=2026-12-31  appr=91%  pe=53.9
+  16. VRT    yield= 3.21%  strike=190.0  prem=6.10  delta=-0.284  exp=2026-12-31  appr=57%  pe=38.4
+  17. JBL    yield= 3.12%  strike=240.0  prem=7.50  delta=-0.298  exp=2026-12-31  appr=89%  pe=26.4
+  18. TWLO   yield= 3.06%  strike=180.0  prem=5.50  delta=-0.301  exp=2026-12-31  appr=75%  pe=23.3
+  19. FTNT   yield= 2.68%  strike=155.0  prem=4.15  delta=-0.300  exp=2026-12-31  appr=68%  pe=53.8
+  20. GEV    yield= 2.61%  strike=790.0  prem=20.60  delta=-0.299  exp=2026-12-31  appr=146%  pe=22.1
