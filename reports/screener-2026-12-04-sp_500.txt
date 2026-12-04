@@ -1,0 +1,24 @@
+Daily Stock Screener - run 2026-12-04
+Candidates scanned: 503
+Qualifying tickers: 19
+
+Ranked by premium yield (descending):
+   1. HWM    yield= 9.33%  strike=225.0  prem=21.00  delta=-0.000  exp=2026-12-31  appr=94%  pe=45.4
+   2. CIEN   yield= 8.55%  strike=230.0  prem=19.66  delta=-0.000  exp=2026-12-31  appr=301%  pe=58.1
+   3. SNDK   yield= 7.36%  strike=93.75  prem=6.90  delta=-0.279  exp=2026-12-31  appr=1998%  pe=6.4
+   4. TWLO   yield= 7.00%  strike=190.0  prem=13.30  delta=-0.000  exp=2026-12-31  appr=75%  pe=23.3
+   5. COHR   yield= 6.27%  strike=255.0  prem=16.00  delta=-0.000  exp=2026-12-31  appr=141%  pe=54.0
+   6. HPE    yield= 5.85%  strike=47.0  prem=2.75  delta=-0.002  exp=2026-12-31  appr=131%  pe=15.6
+   7. AMAT   yield= 5.79%  strike=335.0  prem=19.40  delta=-0.000  exp=2026-12-31  appr=93%  pe=26.2
+   8. VRT    yield= 5.05%  strike=200.0  prem=10.10  delta=-0.000  exp=2026-12-31  appr=57%  pe=38.4
+   9. AVGO   yield= 4.93%  strike=335.0  prem=16.53  delta=-0.000  exp=2026-12-31  appr=105%  pe=41.7
+  10. WDC    yield= 4.93%  strike=310.0  prem=15.28  delta=-0.000  exp=2026-12-31  appr=506%  pe=11.4
+  11. FCX    yield= 4.61%  strike=51.0  prem=2.35  delta=-0.000  exp=2026-12-31  appr=28%  pe=22.3
+  12. DELL   yield= 4.41%  strike=355.0  prem=15.64  delta=-0.000  exp=2026-12-31  appr=207%  pe=21.9
+  13. EMR    yield= 4.37%  strike=165.0  prem=7.21  delta=-0.000  exp=2026-12-31  appr=30%  pe=35.4
+  14. MU     yield= 4.03%  strike=670.0  prem=27.00  delta=-0.000  exp=2026-12-31  appr=641%  pe=9.7
+  15. ANET   yield= 4.03%  strike=190.0  prem=7.65  delta=-0.000  exp=2026-12-31  appr=91%  pe=53.9
+  16. COP    yield= 3.54%  strike=134.0  prem=4.75  delta=-0.000  exp=2026-12-31  appr=41%  pe=14.5
+  17. ULTA   yield= 2.81%  strike=600.0  prem=16.85  delta=-0.000  exp=2026-12-31  appr=59%  pe=23.2
+  18. BBY    yield= 2.58%  strike=99.0  prem=2.55  delta=-0.000  exp=2026-12-31  appr=28%  pe=14.8
+  19. IBKR   yield= 2.53%  strike=73.0  prem=1.85  delta=-0.000  exp=2026-12-31  appr=68%  pe=28.2

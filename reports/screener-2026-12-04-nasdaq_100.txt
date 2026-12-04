@@ -1,0 +1,11 @@
+Daily Stock Screener - run 2026-12-04
+Candidates scanned: 101
+Qualifying tickers: 6
+
+Ranked by premium yield (descending):
+   1. ALAB   yield= 9.20%  strike=205.0  prem=18.85  delta=-0.000  exp=2026-12-31  appr=89%  pe=86.0
+   2. SNDK   yield= 7.36%  strike=93.75  prem=6.90  delta=-0.279  exp=2026-12-31  appr=1998%  pe=6.4
+   3. AMAT   yield= 5.79%  strike=335.0  prem=19.40  delta=-0.000  exp=2026-12-31  appr=93%  pe=26.2
+   4. AVGO   yield= 4.93%  strike=335.0  prem=16.53  delta=-0.000  exp=2026-12-31  appr=105%  pe=41.7
+   5. WDC    yield= 4.93%  strike=310.0  prem=15.28  delta=-0.000  exp=2026-12-31  appr=506%  pe=11.4
+   6. MU     yield= 4.03%  strike=670.0  prem=27.00  delta=-0.000  exp=2026-12-31  appr=641%  pe=9.7
