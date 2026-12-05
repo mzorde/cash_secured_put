@@ -1,0 +1,18 @@
+Daily Stock Screener - run 2026-12-05
+Candidates scanned: 101
+Qualifying tickers: 13
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 6.49%  strike=92.5  prem=6.00  delta=-0.303  exp=2026-12-31  appr=2177%  pe=6.5
+   2. ALAB   yield= 5.39%  strike=180.0  prem=9.70  delta=-0.287  exp=2026-12-31  appr=76%  pe=79.6
+   3. MU     yield= 5.01%  strike=665.0  prem=33.30  delta=-0.297  exp=2026-12-31  appr=625%  pe=9.8
+   4. MRVL   yield= 4.50%  strike=140.0  prem=6.30  delta=-0.302  exp=2026-12-31  appr=35%  pe=94.9
+   5. WDC    yield= 4.41%  strike=290.0  prem=12.80  delta=-0.304  exp=2026-12-31  appr=482%  pe=11.1
+   6. AMD    yield= 4.25%  strike=415.0  prem=17.65  delta=-0.294  exp=2026-12-31  appr=219%  pe=96.4
+   7. AVGO   yield= 3.88%  strike=295.0  prem=11.45  delta=-0.302  exp=2026-12-31  appr=89%  pe=38.4
+   8. AMAT   yield= 3.75%  strike=300.0  prem=11.25  delta=-0.308  exp=2026-12-31  appr=90%  pe=25.5
+   9. KLAC   yield= 3.70%  strike=135.0  prem=5.00  delta=-0.298  exp=2026-12-31  appr=130%  pe=31.7
+  10. TER    yield= 3.67%  strike=215.0  prem=7.90  delta=-0.291  exp=2026-12-31  appr=108%  pe=27.1
+  11. LRCX   yield= 3.67%  strike=180.0  prem=6.60  delta=-0.282  exp=2026-12-31  appr=166%  pe=29.3
+  12. ASML   yield= 2.57%  strike=1250.0  prem=32.10  delta=-0.315  exp=2026-12-31  appr=89%  pe=32.6
+  13. ADI    yield= 2.55%  strike=330.0  prem=8.40  delta=-0.308  exp=2026-12-31  appr=68%  pe=34.3
