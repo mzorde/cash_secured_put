@@ -1,0 +1,15 @@
+Daily Stock Screener - run 2026-12-08
+Candidates scanned: 101
+Qualifying tickers: 10
+
+Ranked by premium yield (descending):
+   1. LRCX   yield= 8.27%  strike=185.0  prem=15.30  delta=-0.000  exp=2027-01-08  appr=150%  pe=28.4
+   2. WDC    yield= 8.03%  strike=290.0  prem=23.28  delta=-0.000  exp=2027-01-08  appr=462%  pe=11.1
+   3. ALAB   yield= 7.30%  strike=165.0  prem=12.05  delta=-0.000  exp=2027-01-08  appr=53%  pe=73.8
+   4. SHOP   yield= 5.54%  strike=139.0  prem=7.70  delta=-0.001  exp=2027-01-08  appr=28%  pe=90.2
+   5. MRVL   yield= 5.19%  strike=130.0  prem=6.75  delta=-0.000  exp=2027-01-08  appr=38%  pe=91.7
+   6. AMD    yield= 4.51%  strike=375.0  prem=16.90  delta=-0.000  exp=2027-01-08  appr=228%  pe=91.6
+   7. AMAT   yield= 4.17%  strike=275.0  prem=11.47  delta=-0.000  exp=2027-01-08  appr=84%  pe=24.7
+   8. MU     yield= 3.94%  strike=635.0  prem=25.02  delta=-0.000  exp=2027-01-08  appr=563%  pe=9.1
+   9. VRTX   yield= 3.74%  strike=530.0  prem=19.80  delta=-0.000  exp=2027-01-08  appr=15%  pe=35.1
+  10. TER    yield= 3.57%  strike=195.0  prem=6.97  delta=-0.000  exp=2027-01-08  appr=87%  pe=25.5

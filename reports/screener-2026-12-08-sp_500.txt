@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-08
+Candidates scanned: 503
+Qualifying tickers: 21
+Reported (capped at 20): 20  (omitted 1)
+
+Ranked by premium yield (descending):
+   1. COHR   yield= 8.51%  strike=225.0  prem=19.15  delta=-0.000  exp=2027-01-08  appr=130%  pe=49.5
+   2. LRCX   yield= 8.27%  strike=185.0  prem=15.30  delta=-0.000  exp=2027-01-08  appr=150%  pe=28.4
+   3. WDC    yield= 8.03%  strike=290.0  prem=23.28  delta=-0.000  exp=2027-01-08  appr=462%  pe=11.1
+   4. DG     yield= 5.57%  strike=136.0  prem=7.58  delta=-0.001  exp=2027-01-08  appr=81%  pe=18.1
+   5. MRVL   yield= 5.19%  strike=130.0  prem=6.75  delta=-0.000  exp=2027-01-08  appr=38%  pe=91.7
+   6. JBL    yield= 4.57%  strike=230.0  prem=10.50  delta=-0.000  exp=2027-01-08  appr=77%  pe=24.3
+   7. AMD    yield= 4.51%  strike=375.0  prem=16.90  delta=-0.000  exp=2027-01-08  appr=228%  pe=91.6
+   8. ANET   yield= 4.33%  strike=180.0  prem=7.80  delta=-0.000  exp=2027-01-08  appr=81%  pe=51.3
+   9. AMAT   yield= 4.17%  strike=275.0  prem=11.47  delta=-0.000  exp=2027-01-08  appr=84%  pe=24.7
+  10. GLW    yield= 4.05%  strike=95.0  prem=3.85  delta=-0.000  exp=2027-01-08  appr=127%  pe=43.4
+  11. MU     yield= 3.94%  strike=635.0  prem=25.02  delta=-0.000  exp=2027-01-08  appr=563%  pe=9.1
+  12. DLTR   yield= 3.91%  strike=142.0  prem=5.55  delta=-0.001  exp=2027-01-08  appr=110%  pe=18.2
+  13. BBY    yield= 3.80%  strike=100.0  prem=3.80  delta=-0.001  exp=2027-01-08  appr=30%  pe=14.6
+  14. GM     yield= 3.76%  strike=80.0  prem=3.01  delta=-0.001  exp=2027-01-08  appr=63%  pe=18.5
+  15. VRTX   yield= 3.74%  strike=530.0  prem=19.80  delta=-0.000  exp=2027-01-08  appr=15%  pe=35.1
+  16. TER    yield= 3.57%  strike=195.0  prem=6.97  delta=-0.000  exp=2027-01-08  appr=87%  pe=25.5
+  17. CIEN   yield= 3.32%  strike=205.0  prem=6.80  delta=-0.000  exp=2027-01-08  appr=270%  pe=53.5
+  18. BMY    yield= 3.13%  strike=63.0  prem=1.97  delta=-0.001  exp=2027-01-08  appr=21%  pe=14.3
+  19. GEV    yield= 2.82%  strike=640.0  prem=18.06  delta=-0.000  exp=2027-01-08  appr=119%  pe=19.2
+  20. FCX    yield= 2.60%  strike=47.0  prem=1.22  delta=-0.001  exp=2027-01-08  appr=23%  pe=22.1
