@@ -1,0 +1,6 @@
+Daily Stock Screener - run 2026-12-09
+Candidates scanned: 101
+Qualifying tickers: 0
+
+Ranked by premium yield (descending):
+  No stocks qualified.
