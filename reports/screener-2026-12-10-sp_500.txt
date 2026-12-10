@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-10
+Candidates scanned: 503
+Qualifying tickers: 51
+Reported (capped at 20): 20  (omitted 31)
+
+Ranked by premium yield (descending):
+   1. LIN    yield=40.83%  strike=720.0  prem=294.00  delta=-0.527  exp=2027-01-15  appr=20%  pe=34.7
+   2. A      yield=39.77%  strike=220.0  prem=87.50  delta=-0.421  exp=2027-01-15  appr=31%  pe=35.8
+   3. FFIV   yield=37.54%  strike=520.0  prem=195.20  delta=-0.497  exp=2027-01-15  appr=57%  pe=32.1
+   4. CB     yield=33.56%  strike=410.0  prem=137.60  delta=-0.394  exp=2027-01-15  appr=38%  pe=13.0
+   5. SJM    yield=33.15%  strike=165.0  prem=54.70  delta=-0.503  exp=2027-01-15  appr=25%  pe=60.2
+   6. PWR    yield=29.40%  strike=770.0  prem=226.40  delta=-0.517  exp=2027-01-15  appr=101%  pe=58.1
+   7. SOLV   yield=28.73%  strike=110.0  prem=31.60  delta=-0.581  exp=2027-01-15  appr=25%  pe=97.5
+   8. PLD    yield=28.06%  strike=155.0  prem=43.50  delta=-0.541  exp=2027-01-15  appr=20%  pe=28.2
+   9. FOXA   yield=25.62%  strike=80.0  prem=20.50  delta=-0.458  exp=2027-01-15  appr=56%  pe=14.9
+  10. COR    yield=25.54%  strike=370.0  prem=94.50  delta=-0.392  exp=2027-01-15  appr=54%  pe=19.9
+  11. DD     yield=24.55%  strike=110.0  prem=27.00  delta=-0.192  exp=2027-01-15  appr=61%  pe=56.1
+  12. RSG    yield=16.81%  strike=270.0  prem=45.40  delta=-0.517  exp=2027-01-15  appr=21%  pe=34.5
+  13. HST    yield=15.76%  strike=27.28  prem=4.30  delta=-0.468  exp=2027-01-15  appr=54%  pe=19.0
+  14. NOC    yield=15.19%  strike=620.0  prem=94.20  delta=-0.543  exp=2027-01-15  appr=23%  pe=18.1
+  15. CPAY   yield=14.57%  strike=350.0  prem=51.00  delta=-0.225  exp=2027-01-15  appr=29%  pe=25.5
+  16. STLD   yield=10.00%  strike=155.0  prem=15.50  delta=-0.175  exp=2027-01-15  appr=71%  pe=16.8
+  17. FLEX   yield= 9.90%  strike=30.0  prem=2.97  delta=-0.059  exp=2027-01-15  appr=89%  pe=25.6
+  18. MRVL   yield= 9.13%  strike=150.0  prem=13.70  delta=-0.001  exp=2027-01-08  appr=45%  pe=47.8
+  19. AMD    yield= 8.51%  strike=425.0  prem=36.15  delta=-0.000  exp=2027-01-08  appr=243%  pe=93.6
+  20. TDY    yield= 8.40%  strike=650.0  prem=54.60  delta=-0.412  exp=2027-01-15  appr=41%  pe=29.6

@@ -1,0 +1,17 @@
+Daily Stock Screener - run 2026-12-10
+Candidates scanned: 101
+Qualifying tickers: 12
+
+Ranked by premium yield (descending):
+   1. LIN    yield=40.83%  strike=720.0  prem=294.00  delta=-0.527  exp=2027-01-15  appr=20%  pe=34.7
+   2. MRVL   yield= 9.13%  strike=150.0  prem=13.70  delta=-0.001  exp=2027-01-08  appr=45%  pe=47.8
+   3. AMD    yield= 8.51%  strike=425.0  prem=36.15  delta=-0.000  exp=2027-01-08  appr=243%  pe=93.6
+   4. ALAB   yield= 8.41%  strike=170.0  prem=14.30  delta=-0.000  exp=2027-01-08  appr=63%  pe=76.0
+   5. KLAC   yield= 8.14%  strike=140.0  prem=11.40  delta=-0.001  exp=2027-01-08  appr=127%  pe=36.1
+   6. TER    yield= 7.67%  strike=215.0  prem=16.49  delta=-0.000  exp=2027-01-08  appr=97%  pe=26.3
+   7. MU     yield= 6.97%  strike=695.0  prem=48.45  delta=-0.000  exp=2027-01-08  appr=657%  pe=8.9
+   8. MPWR   yield= 6.05%  strike=660.0  prem=39.90  delta=-0.077  exp=2027-01-15  appr=132%  pe=74.9
+   9. SHOP   yield= 5.70%  strike=150.0  prem=8.55  delta=-0.000  exp=2027-01-08  appr=36%  pe=92.8
+  10. LRCX   yield= 4.91%  strike=170.0  prem=8.35  delta=-0.000  exp=2027-01-08  appr=159%  pe=28.6
+  11. ASML   yield= 3.08%  strike=1225.0  prem=37.73  delta=-0.000  exp=2027-01-08  appr=89%  pe=32.3
+  12. AVGO   yield= 3.04%  strike=280.0  prem=8.50  delta=-0.000  exp=2027-01-08  appr=87%  pe=40.1
