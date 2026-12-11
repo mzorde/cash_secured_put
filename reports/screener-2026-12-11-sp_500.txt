@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-11
+Candidates scanned: 503
+Qualifying tickers: 50
+Reported (capped at 20): 20  (omitted 30)
+
+Ranked by premium yield (descending):
+   1. VEEV   yield=42.70%  strike=370.0  prem=158.00  delta=-0.485  exp=2027-01-15  appr=16%  pe=41.7
+   2. FFIV   yield=40.20%  strike=540.0  prem=217.10  delta=-0.543  exp=2027-01-15  appr=49%  pe=30.9
+   3. A      yield=39.77%  strike=220.0  prem=87.50  delta=-0.450  exp=2027-01-15  appr=27%  pe=34.3
+   4. CB     yield=33.56%  strike=410.0  prem=137.60  delta=-0.406  exp=2027-01-15  appr=35%  pe=12.8
+   5. SJM    yield=33.15%  strike=165.0  prem=54.70  delta=-0.506  exp=2027-01-15  appr=26%  pe=60.1
+   6. FOXA   yield=25.62%  strike=80.0  prem=20.50  delta=-0.462  exp=2027-01-15  appr=57%  pe=15.1
+   7. COR    yield=25.54%  strike=370.0  prem=94.50  delta=-0.394  exp=2027-01-15  appr=57%  pe=20.0
+   8. DD     yield=24.55%  strike=110.0  prem=27.00  delta=-0.207  exp=2027-01-15  appr=54%  pe=51.9
+   9. RSG    yield=16.81%  strike=270.0  prem=45.40  delta=-0.538  exp=2027-01-15  appr=20%  pe=34.2
+  10. HST    yield=15.76%  strike=27.28  prem=4.30  delta=-0.489  exp=2027-01-15  appr=52%  pe=18.7
+  11. CPAY   yield=14.57%  strike=350.0  prem=51.00  delta=-0.238  exp=2027-01-15  appr=23%  pe=24.6
+  12. SNDK   yield=10.47%  strike=85.0  prem=8.90  delta=-0.000  exp=2027-01-08  appr=1798%  pe=5.2
+  13. STLD   yield=10.00%  strike=155.0  prem=15.50  delta=-0.195  exp=2027-01-15  appr=64%  pe=15.5
+  14. FLEX   yield= 9.90%  strike=30.0  prem=2.97  delta=-0.067  exp=2027-01-15  appr=74%  pe=23.8
+  15. TDY    yield= 8.40%  strike=650.0  prem=54.60  delta=-0.461  exp=2027-01-15  appr=36%  pe=28.8
+  16. COHR   yield= 7.85%  strike=225.0  prem=17.66  delta=-0.000  exp=2027-01-08  appr=130%  pe=49.5
+  17. CIEN   yield= 7.45%  strike=220.0  prem=16.38  delta=-0.000  exp=2027-01-08  appr=219%  pe=53.6
+  18. SN     yield= 6.05%  strike=92.5  prem=5.60  delta=-0.053  exp=2027-01-15  appr=143%  pe=41.4
+  19. FOX    yield= 6.05%  strike=60.0  prem=3.63  delta=-0.001  exp=2027-01-15  appr=48%  pe=13.5
+  20. MPWR   yield= 5.94%  strike=1230.0  prem=73.01  delta=-0.305  exp=2027-01-08  appr=110%  pe=71.1
