@@ -1,0 +1,23 @@
+Daily Stock Screener - run 2026-12-15
+Candidates scanned: 101
+Qualifying tickers: 18
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 7.87%  strike=76.25  prem=6.00  delta=-0.299  exp=2027-01-15  appr=1795%  pe=5.4
+   2. ALAB   yield= 7.86%  strike=175.0  prem=13.75  delta=-0.307  exp=2027-01-15  appr=49%  pe=76.7
+   3. TER    yield= 6.24%  strike=210.0  prem=13.10  delta=-0.327  exp=2027-01-15  appr=76%  pe=26.0
+   4. MRVL   yield= 5.64%  strike=140.0  prem=7.90  delta=-0.300  exp=2027-01-15  appr=23%  pe=47.6
+   5. MU     yield= 5.49%  strike=700.0  prem=38.45  delta=-0.290  exp=2027-01-15  appr=617%  pe=10.4
+   6. AMD    yield= 5.41%  strike=380.0  prem=20.55  delta=-0.305  exp=2027-01-15  appr=226%  pe=88.3
+   7. WDC    yield= 5.17%  strike=300.0  prem=15.50  delta=-0.288  exp=2027-01-15  appr=574%  pe=11.6
+   8. LRCX   yield= 4.97%  strike=160.0  prem=7.95  delta=-0.291  exp=2027-01-15  appr=128%  pe=26.1
+   9. AMAT   yield= 4.83%  strike=270.0  prem=13.05  delta=-0.290  exp=2027-01-15  appr=77%  pe=23.4
+  10. KLAC   yield= 4.64%  strike=125.0  prem=5.80  delta=-0.297  exp=2027-01-15  appr=110%  pe=34.1
+  11. MPWR   yield= 4.43%  strike=1210.0  prem=53.60  delta=-0.301  exp=2027-01-15  appr=112%  pe=72.4
+  12. NXPI   yield= 3.70%  strike=230.0  prem=8.50  delta=-0.309  exp=2027-01-15  appr=16%  pe=19.3
+  13. CSCO   yield= 3.61%  strike=115.0  prem=4.15  delta=-0.353  exp=2027-01-15  appr=114%  pe=31.8
+  14. AVGO   yield= 3.55%  strike=330.0  prem=11.70  delta=-0.295  exp=2027-01-15  appr=44%  pe=37.9
+  15. ADI    yield= 3.45%  strike=310.0  prem=10.70  delta=-0.305  exp=2027-01-15  appr=57%  pe=32.3
+  16. FTNT   yield= 3.38%  strike=160.0  prem=5.40  delta=-0.294  exp=2027-01-15  appr=75%  pe=53.8
+  17. ASML   yield= 3.30%  strike=1220.0  prem=40.20  delta=-0.305  exp=2027-01-15  appr=82%  pe=32.0
+  18. TXN    yield= 2.98%  strike=245.0  prem=7.30  delta=-0.283  exp=2027-01-15  appr=46%  pe=34.1
