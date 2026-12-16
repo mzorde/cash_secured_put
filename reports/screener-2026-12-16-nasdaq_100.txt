@@ -1,0 +1,16 @@
+Daily Stock Screener - run 2026-12-16
+Candidates scanned: 101
+Qualifying tickers: 11
+
+Ranked by premium yield (descending):
+   1. AAPL   yield=53.08%  strike=550.0  prem=291.95  delta=-0.522  exp=2027-01-15  appr=34%  pe=36.5
+   2. REGN   yield=45.97%  strike=1140.0  prem=524.10  delta=-0.318  exp=2027-01-15  appr=44%  pe=21.8
+   3. CSCO   yield=33.86%  strike=145.0  prem=49.10  delta=-0.475  exp=2027-01-15  appr=113%  pe=31.5
+   4. MAR    yield=30.90%  strike=490.0  prem=151.40  delta=-0.510  exp=2027-01-15  appr=43%  pe=39.7
+   5. ALAB   yield=10.30%  strike=185.0  prem=19.05  delta=-0.525  exp=2027-01-15  appr=41%  pe=74.2
+   6. MU     yield= 8.68%  strike=740.0  prem=64.20  delta=-0.006  exp=2027-01-15  appr=587%  pe=10.0
+   7. AMD    yield= 7.75%  strike=410.0  prem=31.79  delta=-0.533  exp=2027-01-15  appr=222%  pe=88.8
+   8. MRVL   yield= 7.07%  strike=145.0  prem=10.25  delta=-0.011  exp=2027-01-15  appr=19%  pe=93.2
+   9. MPWR   yield= 6.05%  strike=660.0  prem=39.90  delta=-0.084  exp=2027-01-15  appr=108%  pe=70.6
+  10. AVGO   yield= 4.84%  strike=340.0  prem=16.45  delta=-0.001  exp=2027-01-15  appr=42%  pe=37.6
+  11. ROST   yield= 2.67%  strike=105.0  prem=2.80  delta=-0.068  exp=2027-01-15  appr=31%  pe=22.4

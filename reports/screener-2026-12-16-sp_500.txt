@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-16
+Candidates scanned: 503
+Qualifying tickers: 56
+Reported (capped at 20): 20  (omitted 36)
+
+Ranked by premium yield (descending):
+   1. COHR   yield=64.22%  strike=550.0  prem=353.20  delta=-0.549  exp=2027-01-15  appr=134%  pe=52.2
+   2. AAPL   yield=53.08%  strike=550.0  prem=291.95  delta=-0.522  exp=2027-01-15  appr=34%  pe=36.5
+   3. IBM    yield=48.15%  strike=410.0  prem=197.40  delta=-0.520  exp=2027-01-15  appr=24%  pe=22.7
+   4. REGN   yield=45.97%  strike=1140.0  prem=524.10  delta=-0.318  exp=2027-01-15  appr=44%  pe=21.8
+   5. RTX    yield=44.56%  strike=310.0  prem=138.15  delta=-0.586  exp=2027-01-15  appr=80%  pe=32.5
+   6. VEEV   yield=42.70%  strike=370.0  prem=158.00  delta=-0.509  exp=2027-01-15  appr=18%  pe=40.9
+   7. BBY    yield=41.88%  strike=125.0  prem=52.35  delta=-0.485  exp=2027-01-15  appr=18%  pe=13.0
+   8. TKO    yield=40.96%  strike=260.0  prem=106.50  delta=-0.386  exp=2027-01-15  appr=53%  pe=59.1
+   9. A      yield=39.77%  strike=220.0  prem=87.50  delta=-0.458  exp=2027-01-15  appr=29%  pe=33.9
+  10. V      yield=38.35%  strike=520.0  prem=199.40  delta=-0.441  exp=2027-01-15  appr=38%  pe=33.9
+  11. HWM    yield=37.47%  strike=300.0  prem=112.40  delta=-0.478  exp=2027-01-15  appr=111%  pe=45.3
+  12. DLTR   yield=34.56%  strike=180.0  prem=62.20  delta=-0.492  exp=2027-01-15  appr=108%  pe=17.2
+  13. CSCO   yield=33.86%  strike=145.0  prem=49.10  delta=-0.475  exp=2027-01-15  appr=113%  pe=31.5
+  14. CB     yield=33.56%  strike=410.0  prem=137.60  delta=-0.438  exp=2027-01-15  appr=31%  pe=12.4
+  15. SJM    yield=33.27%  strike=165.0  prem=54.90  delta=-0.561  exp=2027-01-15  appr=22%  pe=57.0
+  16. DIS    yield=32.15%  strike=165.0  prem=53.05  delta=-0.528  exp=2027-01-15  appr=20%  pe=23.0
+  17. WM     yield=31.67%  strike=300.0  prem=95.00  delta=-0.550  exp=2027-01-15  appr=17%  pe=31.0
+  18. CBOE   yield=31.20%  strike=410.0  prem=127.90  delta=-0.418  exp=2027-01-15  appr=91%  pe=26.6
+  19. MAR    yield=30.90%  strike=490.0  prem=151.40  delta=-0.510  exp=2027-01-15  appr=43%  pe=39.7
+  20. DG     yield=30.30%  strike=165.0  prem=50.00  delta=-0.497  exp=2027-01-15  appr=93%  pe=17.8
