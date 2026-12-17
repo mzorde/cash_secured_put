@@ -1,0 +1,21 @@
+Daily Stock Screener - run 2026-12-17
+Candidates scanned: 101
+Qualifying tickers: 16
+
+Ranked by premium yield (descending):
+   1. ALAB   yield= 6.92%  strike=185.0  prem=12.80  delta=-0.290  exp=2027-01-15  appr=62%  pe=82.0
+   2. SNDK   yield= 6.79%  strike=82.5  prem=5.60  delta=-0.294  exp=2027-01-15  appr=1945%  pe=5.9
+   3. MU     yield= 5.09%  strike=740.0  prem=37.65  delta=-0.308  exp=2027-01-15  appr=642%  pe=10.7
+   4. AMD    yield= 5.01%  strike=420.0  prem=21.05  delta=-0.308  exp=2027-01-15  appr=264%  pe=97.1
+   5. WDC    yield= 4.94%  strike=320.0  prem=15.80  delta=-0.304  exp=2027-01-15  appr=616%  pe=12.3
+   6. MRVL   yield= 4.83%  strike=145.0  prem=7.00  delta=-0.290  exp=2027-01-15  appr=42%  pe=49.4
+   7. TER    yield= 4.45%  strike=220.0  prem=9.80  delta=-0.316  exp=2027-01-15  appr=87%  pe=27.3
+   8. MPWR   yield= 4.27%  strike=1280.0  prem=54.60  delta=-0.304  exp=2027-01-15  appr=123%  pe=76.3
+   9. AMAT   yield= 4.21%  strike=280.0  prem=11.80  delta=-0.291  exp=2027-01-15  appr=82%  pe=24.7
+  10. LRCX   yield= 4.18%  strike=170.0  prem=7.10  delta=-0.292  exp=2027-01-15  appr=141%  pe=27.6
+  11. KLAC   yield= 4.00%  strike=130.0  prem=5.20  delta=-0.295  exp=2027-01-15  appr=118%  pe=35.3
+  12. FTNT   yield= 3.85%  strike=165.0  prem=6.35  delta=-0.327  exp=2027-01-15  appr=78%  pe=55.8
+  13. AVGO   yield= 3.76%  strike=340.0  prem=12.80  delta=-0.315  exp=2027-01-15  appr=53%  pe=38.5
+  14. NXPI   yield= 3.17%  strike=240.0  prem=7.60  delta=-0.331  exp=2027-01-15  appr=20%  pe=19.9
+  15. ASML   yield= 3.02%  strike=1260.0  prem=38.10  delta=-0.316  exp=2027-01-15  appr=84%  pe=32.8
+  16. ADI    yield= 2.75%  strike=320.0  prem=8.80  delta=-0.306  exp=2027-01-15  appr=63%  pe=33.6
