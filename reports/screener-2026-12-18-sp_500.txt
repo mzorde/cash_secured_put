@@ -1,0 +1,21 @@
+Daily Stock Screener - run 2026-12-18
+Candidates scanned: 503
+Qualifying tickers: 16
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 5.25%  strike=83.75  prem=4.40  delta=-0.308  exp=2027-01-15  appr=1945%  pe=6.2
+   2. TWLO   yield= 4.00%  strike=170.0  prem=6.80  delta=-0.328  exp=2027-01-15  appr=70%  pe=21.5
+   3. APP    yield= 3.88%  strike=420.0  prem=16.30  delta=-0.310  exp=2027-01-15  appr=43%  pe=30.3
+   4. OKTA   yield= 3.54%  strike=195.0  prem=6.90  delta=-0.308  exp=2027-01-15  appr=157%  pe=95.0
+   5. HAS    yield= 3.22%  strike=115.0  prem=3.70  delta=-0.374  exp=2027-01-15  appr=117%  pe=17.4
+   6. VRT    yield= 3.09%  strike=170.0  prem=5.25  delta=-0.323  exp=2027-01-15  appr=59%  pe=36.0
+   7. CIEN   yield= 3.08%  strike=260.0  prem=8.00  delta=-0.321  exp=2027-01-15  appr=233%  pe=51.3
+   8. L      yield= 3.05%  strike=95.0  prem=2.90  delta=-0.259  exp=2027-01-15  appr=26%  pe=14.2
+   9. TER    yield= 3.00%  strike=220.0  prem=6.60  delta=-0.316  exp=2027-01-15  appr=93%  pe=29.3
+  10. LUV    yield= 2.97%  strike=40.0  prem=1.19  delta=-0.370  exp=2027-01-15  appr=32%  pe=21.3
+  11. COHR   yield= 2.96%  strike=240.0  prem=7.10  delta=-0.323  exp=2027-01-15  appr=166%  pe=59.5
+  12. NRG    yield= 2.80%  strike=100.0  prem=2.80  delta=-0.362  exp=2027-01-15  appr=20%  pe=18.6
+  13. STLD   yield= 2.75%  strike=200.0  prem=5.50  delta=-0.326  exp=2027-01-15  appr=84%  pe=15.1
+  14. RL     yield= 2.73%  strike=370.0  prem=10.10  delta=-0.337  exp=2027-01-15  appr=78%  pe=21.6
+  15. DELL   yield= 2.65%  strike=300.0  prem=7.95  delta=-0.316  exp=2027-01-15  appr=195%  pe=14.4
+  16. CVNA   yield= 2.54%  strike=72.0  prem=1.83  delta=-0.297  exp=2027-01-15  appr=65%  pe=37.2

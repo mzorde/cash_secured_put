@@ -1,0 +1,9 @@
+Daily Stock Screener - run 2026-12-18
+Candidates scanned: 101
+Qualifying tickers: 4
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 5.25%  strike=83.75  prem=4.40  delta=-0.308  exp=2027-01-15  appr=1945%  pe=6.2
+   2. APP    yield= 3.88%  strike=420.0  prem=16.30  delta=-0.310  exp=2027-01-15  appr=43%  pe=30.3
+   3. TER    yield= 3.00%  strike=220.0  prem=6.60  delta=-0.316  exp=2027-01-15  appr=93%  pe=29.3
+   4. ALAB   yield= 2.59%  strike=185.0  prem=4.80  delta=-0.287  exp=2027-01-15  appr=69%  pe=94.0
