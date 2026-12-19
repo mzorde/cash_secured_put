@@ -1,0 +1,16 @@
+Daily Stock Screener - run 2026-12-19
+Candidates scanned: 101
+Qualifying tickers: 11
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 6.97%  strike=87.5  prem=6.10  delta=-0.290  exp=2027-01-15  appr=2046%  pe=5.9
+   2. MU     yield= 5.85%  strike=800.0  prem=46.80  delta=-0.286  exp=2027-01-15  appr=893%  pe=7.3
+   3. TER    yield= 5.54%  strike=240.0  prem=13.30  delta=-0.325  exp=2027-01-15  appr=105%  pe=28.2
+   4. ALAB   yield= 5.52%  strike=220.0  prem=12.15  delta=-0.319  exp=2027-01-15  appr=90%  pe=95.1
+   5. STX    yield= 4.56%  strike=590.0  prem=26.90  delta=-0.314  exp=2027-01-15  appr=637%  pe=32.2
+   6. WDC    yield= 4.17%  strike=350.0  prem=14.60  delta=-0.286  exp=2027-01-15  appr=748%  pe=12.8
+   7. MRVL   yield= 4.12%  strike=165.0  prem=6.80  delta=-0.309  exp=2027-01-15  appr=63%  pe=54.4
+   8. LRCX   yield= 3.65%  strike=185.0  prem=6.75  delta=-0.283  exp=2027-01-15  appr=184%  pe=29.4
+   9. MPWR   yield= 3.31%  strike=1440.0  prem=47.70  delta=-0.297  exp=2027-01-15  appr=165%  pe=84.3
+  10. AMAT   yield= 3.00%  strike=300.0  prem=9.00  delta=-0.268  exp=2027-01-15  appr=105%  pe=26.0
+  11. QCOM   yield= 2.63%  strike=160.0  prem=4.20  delta=-0.321  exp=2027-01-15  appr=17%  pe=13.3

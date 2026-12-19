@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-19
+Candidates scanned: 503
+Qualifying tickers: 23
+Reported (capped at 20): 20  (omitted 3)
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 6.97%  strike=87.5  prem=6.10  delta=-0.290  exp=2027-01-15  appr=2046%  pe=5.9
+   2. MU     yield= 5.85%  strike=800.0  prem=46.80  delta=-0.286  exp=2027-01-15  appr=893%  pe=7.3
+   3. TER    yield= 5.54%  strike=240.0  prem=13.30  delta=-0.325  exp=2027-01-15  appr=105%  pe=28.2
+   4. CIEN   yield= 4.71%  strike=280.0  prem=13.20  delta=-0.326  exp=2027-01-15  appr=247%  pe=50.5
+   5. STX    yield= 4.56%  strike=590.0  prem=26.90  delta=-0.314  exp=2027-01-15  appr=637%  pe=32.2
+   6. WDC    yield= 4.17%  strike=350.0  prem=14.60  delta=-0.286  exp=2027-01-15  appr=748%  pe=12.8
+   7. MRVL   yield= 4.12%  strike=165.0  prem=6.80  delta=-0.309  exp=2027-01-15  appr=63%  pe=54.4
+   8. TWLO   yield= 4.06%  strike=165.0  prem=6.70  delta=-0.275  exp=2027-01-15  appr=67%  pe=20.5
+   9. LRCX   yield= 3.65%  strike=185.0  prem=6.75  delta=-0.283  exp=2027-01-15  appr=184%  pe=29.4
+  10. GLW    yield= 3.57%  strike=105.0  prem=3.75  delta=-0.303  exp=2027-01-15  appr=144%  pe=44.5
+  11. COHR   yield= 3.50%  strike=260.0  prem=9.10  delta=-0.269  exp=2027-01-15  appr=199%  pe=60.7
+  12. VRT    yield= 3.36%  strike=180.0  prem=6.05  delta=-0.324  exp=2027-01-15  appr=65%  pe=36.3
+  13. MPWR   yield= 3.31%  strike=1440.0  prem=47.70  delta=-0.297  exp=2027-01-15  appr=165%  pe=84.3
+  14. DELL   yield= 3.28%  strike=320.0  prem=10.50  delta=-0.272  exp=2027-01-15  appr=221%  pe=13.8
+  15. L      yield= 3.05%  strike=95.0  prem=2.90  delta=-0.242  exp=2027-01-15  appr=26%  pe=14.3
+  16. FIX    yield= 3.02%  strike=1140.0  prem=34.40  delta=-0.312  exp=2027-01-15  appr=180%  pe=26.3
+  17. AMAT   yield= 3.00%  strike=300.0  prem=9.00  delta=-0.268  exp=2027-01-15  appr=105%  pe=26.0
+  18. ILMN   yield= 2.68%  strike=220.0  prem=5.90  delta=-0.331  exp=2027-01-15  appr=73%  pe=40.2
+  19. HOOD   yield= 2.63%  strike=65.0  prem=1.71  delta=-0.229  exp=2027-01-15  appr=96%  pe=33.7
+  20. QCOM   yield= 2.63%  strike=160.0  prem=4.20  delta=-0.321  exp=2027-01-15  appr=17%  pe=13.3
