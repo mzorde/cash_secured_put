@@ -1,0 +1,17 @@
+Daily Stock Screener - run 2026-12-22
+Candidates scanned: 101
+Qualifying tickers: 12
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 6.00%  strike=85.0  prem=5.10  delta=-0.321  exp=2027-01-22  appr=1941%  pe=6.1
+   2. ALAB   yield= 5.05%  strike=205.0  prem=10.35  delta=-0.307  exp=2027-01-22  appr=66%  pe=88.7
+   3. MPWR   yield= 4.60%  strike=1480.0  prem=68.10  delta=-0.376  exp=2027-01-22  appr=152%  pe=84.5
+   4. LRCX   yield= 3.94%  strike=180.0  prem=7.10  delta=-0.324  exp=2027-01-22  appr=163%  pe=28.5
+   5. WDC    yield= 3.79%  strike=340.0  prem=12.90  delta=-0.307  exp=2027-01-22  appr=692%  pe=13.4
+   6. STX    yield= 3.59%  strike=565.0  prem=20.30  delta=-0.299  exp=2027-01-22  appr=607%  pe=32.1
+   7. AMAT   yield= 3.46%  strike=295.0  prem=10.20  delta=-0.292  exp=2027-01-22  appr=93%  pe=25.0
+   8. MU     yield= 3.34%  strike=745.0  prem=24.85  delta=-0.294  exp=2027-01-22  appr=796%  pe=7.7
+   9. TER    yield= 3.24%  strike=225.0  prem=7.30  delta=-0.296  exp=2027-01-22  appr=91%  pe=28.1
+  10. KLAC   yield= 3.19%  strike=135.0  prem=4.30  delta=-0.270  exp=2027-01-22  appr=130%  pe=36.9
+  11. FTNT   yield= 3.03%  strike=185.0  prem=5.60  delta=-0.328  exp=2027-01-22  appr=102%  pe=63.8
+  12. NXPI   yield= 3.02%  strike=265.0  prem=8.00  delta=-0.387  exp=2027-01-22  appr=32%  pe=21.3

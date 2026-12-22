@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-22
+Candidates scanned: 503
+Qualifying tickers: 22
+Reported (capped at 20): 20  (omitted 2)
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 6.00%  strike=85.0  prem=5.10  delta=-0.321  exp=2027-01-22  appr=1941%  pe=6.1
+   2. CME    yield= 4.91%  strike=330.0  prem=16.20  delta=-0.745  exp=2027-01-22  appr=43%  pe=25.3
+   3. MPWR   yield= 4.60%  strike=1480.0  prem=68.10  delta=-0.376  exp=2027-01-22  appr=152%  pe=84.5
+   4. COHR   yield= 4.15%  strike=260.0  prem=10.80  delta=-0.294  exp=2027-01-22  appr=187%  pe=57.7
+   5. DELL   yield= 4.14%  strike=330.0  prem=13.65  delta=-0.303  exp=2027-01-22  appr=208%  pe=14.8
+   6. LRCX   yield= 3.94%  strike=180.0  prem=7.10  delta=-0.324  exp=2027-01-22  appr=163%  pe=28.5
+   7. HOOD   yield= 3.81%  strike=70.0  prem=2.67  delta=-0.301  exp=2027-01-22  appr=100%  pe=33.4
+   8. WDC    yield= 3.79%  strike=340.0  prem=12.90  delta=-0.307  exp=2027-01-22  appr=692%  pe=13.4
+   9. GLW    yield= 3.62%  strike=105.0  prem=3.80  delta=-0.327  exp=2027-01-22  appr=139%  pe=44.8
+  10. STX    yield= 3.59%  strike=565.0  prem=20.30  delta=-0.299  exp=2027-01-22  appr=607%  pe=32.1
+  11. AMAT   yield= 3.46%  strike=295.0  prem=10.20  delta=-0.292  exp=2027-01-22  appr=93%  pe=25.0
+  12. CIEN   yield= 3.41%  strike=270.0  prem=9.20  delta=-0.291  exp=2027-01-22  appr=235%  pe=50.5
+  13. MU     yield= 3.34%  strike=745.0  prem=24.85  delta=-0.294  exp=2027-01-22  appr=796%  pe=7.7
+  14. TER    yield= 3.24%  strike=225.0  prem=7.30  delta=-0.296  exp=2027-01-22  appr=91%  pe=28.1
+  15. KLAC   yield= 3.19%  strike=135.0  prem=4.30  delta=-0.270  exp=2027-01-22  appr=130%  pe=36.9
+  16. FLEX   yield= 3.12%  strike=80.0  prem=2.50  delta=-0.278  exp=2027-01-15  appr=126%  pe=31.5
+  17. VRT    yield= 3.11%  strike=180.0  prem=5.60  delta=-0.277  exp=2027-01-22  appr=66%  pe=36.5
+  18. FTNT   yield= 3.03%  strike=185.0  prem=5.60  delta=-0.328  exp=2027-01-22  appr=102%  pe=63.8
+  19. NXPI   yield= 3.02%  strike=265.0  prem=8.00  delta=-0.387  exp=2027-01-22  appr=32%  pe=21.3
+  20. HPE    yield= 2.91%  strike=45.0  prem=1.31  delta=-0.278  exp=2027-01-22  appr=132%  pe=15.8
