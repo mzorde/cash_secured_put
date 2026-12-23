@@ -1,0 +1,26 @@
+Daily Stock Screener - run 2026-12-23
+Candidates scanned: 503
+Qualifying tickers: 38
+Reported (capped at 20): 20  (omitted 18)
+
+Ranked by premium yield (descending):
+   1. COHR   yield=10.04%  strike=260.0  prem=26.10  delta=-0.290  exp=2027-01-22  appr=187%  pe=51.5
+   2. SNDK   yield= 8.59%  strike=85.0  prem=7.30  delta=-0.322  exp=2027-01-22  appr=1941%  pe=5.8
+   3. MPWR   yield= 8.32%  strike=1480.0  prem=123.20  delta=-0.376  exp=2027-01-22  appr=152%  pe=78.2
+   4. CIEN   yield= 6.48%  strike=270.0  prem=17.50  delta=-0.293  exp=2027-01-22  appr=235%  pe=46.8
+   5. TER    yield= 6.36%  strike=225.0  prem=14.30  delta=-0.288  exp=2027-01-22  appr=91%  pe=25.7
+   6. LRCX   yield= 6.25%  strike=180.0  prem=11.25  delta=-0.322  exp=2027-01-22  appr=163%  pe=26.8
+   7. VRT    yield= 5.50%  strike=180.0  prem=9.90  delta=-0.280  exp=2027-01-22  appr=66%  pe=34.0
+   8. AMAT   yield= 5.42%  strike=295.0  prem=16.00  delta=-0.290  exp=2027-01-22  appr=93%  pe=23.8
+   9. GNRC   yield= 5.42%  strike=225.0  prem=12.20  delta=-0.422  exp=2027-01-22  appr=48%  pe=42.8
+  10. SN     yield= 5.42%  strike=240.0  prem=13.00  delta=-0.310  exp=2027-01-15  appr=164%  pe=39.6
+  11. STX    yield= 5.13%  strike=565.0  prem=29.00  delta=-0.302  exp=2027-01-22  appr=607%  pe=30.9
+  12. KLAC   yield= 5.11%  strike=135.0  prem=6.90  delta=-0.266  exp=2027-01-22  appr=130%  pe=34.8
+  13. MU     yield= 4.86%  strike=750.0  prem=36.45  delta=-0.307  exp=2027-01-22  appr=796%  pe=7.0
+  14. DELL   yield= 4.83%  strike=330.0  prem=15.95  delta=-0.303  exp=2027-01-22  appr=208%  pe=14.5
+  15. GLW    yield= 4.57%  strike=105.0  prem=4.80  delta=-0.326  exp=2027-01-22  appr=139%  pe=43.3
+  16. NXPI   yield= 4.42%  strike=265.0  prem=11.70  delta=-0.384  exp=2027-01-22  appr=32%  pe=20.8
+  17. HOOD   yield= 4.04%  strike=70.0  prem=2.83  delta=-0.307  exp=2027-01-22  appr=100%  pe=34.7
+  18. CME    yield= 4.03%  strike=330.0  prem=13.30  delta=-0.761  exp=2027-01-22  appr=43%  pe=25.5
+  19. WDC    yield= 3.99%  strike=340.0  prem=13.55  delta=-0.290  exp=2027-01-22  appr=692%  pe=12.4
+  20. FIX    yield= 3.89%  strike=1140.0  prem=44.40  delta=-0.285  exp=2027-01-15  appr=181%  pe=25.3
