@@ -1,0 +1,25 @@
+Daily Stock Screener - run 2026-12-25
+Candidates scanned: 503
+Qualifying tickers: 20
+
+Ranked by premium yield (descending):
+   1. SNDK   yield= 4.88%  strike=80.0  prem=3.90  delta=-0.295  exp=2027-01-22  appr=1844%  pe=5.6
+   2. COHR   yield= 4.25%  strike=240.0  prem=10.20  delta=-0.313  exp=2027-01-22  appr=158%  pe=53.3
+   3. DELL   yield= 3.80%  strike=345.0  prem=13.10  delta=-0.304  exp=2027-01-22  appr=219%  pe=15.9
+   4. TER    yield= 3.71%  strike=205.0  prem=7.60  delta=-0.297  exp=2027-01-22  appr=69%  pe=25.3
+   5. CIEN   yield= 3.68%  strike=250.0  prem=9.20  delta=-0.311  exp=2027-01-22  appr=202%  pe=49.7
+   6. STX    yield= 3.68%  strike=560.0  prem=20.60  delta=-0.306  exp=2027-01-22  appr=596%  pe=31.5
+   7. HOOD   yield= 3.49%  strike=72.0  prem=2.51  delta=-0.308  exp=2027-01-22  appr=90%  pe=35.3
+   8. NXPI   yield= 3.43%  strike=265.0  prem=9.10  delta=-0.436  exp=2027-01-22  appr=29%  pe=21.0
+   9. AMAT   yield= 3.37%  strike=280.0  prem=9.45  delta=-0.310  exp=2027-01-22  appr=80%  pe=23.6
+  10. MU     yield= 3.35%  strike=715.0  prem=23.95  delta=-0.305  exp=2027-01-22  appr=751%  pe=6.9
+  11. CME    yield= 3.27%  strike=330.0  prem=10.80  delta=-0.647  exp=2027-01-22  appr=46%  pe=25.8
+  12. VRT    yield= 3.26%  strike=175.0  prem=5.70  delta=-0.311  exp=2027-01-22  appr=56%  pe=37.3
+  13. KLAC   yield= 3.15%  strike=130.0  prem=4.10  delta=-0.302  exp=2027-01-22  appr=117%  pe=34.4
+  14. LRCX   yield= 3.09%  strike=165.0  prem=5.10  delta=-0.271  exp=2027-01-22  appr=145%  pe=26.7
+  15. MPWR   yield= 2.96%  strike=1350.0  prem=40.00  delta=-0.304  exp=2027-01-22  appr=135%  pe=78.7
+  16. HPE    yield= 2.81%  strike=48.0  prem=1.35  delta=-0.312  exp=2027-01-22  appr=141%  pe=16.6
+  17. GLW    yield= 2.75%  strike=100.0  prem=2.75  delta=-0.283  exp=2027-01-22  appr=129%  pe=43.5
+  18. MCHP   yield= 2.73%  strike=64.0  prem=1.75  delta=-0.319  exp=2027-01-22  appr=22%  pe=50.6
+  19. FCX    yield= 2.71%  strike=49.0  prem=1.33  delta=-0.326  exp=2027-01-22  appr=34%  pe=21.5
+  20. FTNT   yield= 2.55%  strike=190.0  prem=4.85  delta=-0.285  exp=2027-01-22  appr=108%  pe=66.1
